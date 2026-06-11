@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neural.AI - Premium AI Agency</title>
+  
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-mode">
+
+  <!-- Custom Neon Cursor -->
+  <div id="cursor"></div>
+
+  <!-- Cinematic Workflow Background -->
+  <canvas id="canvas-bg"></canvas>
+  <div class="ambient-glow"></div>
+  <div class="ambient-glow blue"></div>
+
+  <!-- Cinematic AI Agent Core -->
+  <div id="ai-core-container">
+    <div class="ai-core">
+      <div class="core-ring ring1"></div>
+      <div class="core-ring ring2"></div>
+      <div class="core-ring ring3"></div>
+      <div class="core-center"></div>
+    </div>
+  </div>
+
+  <!-- Floating 3D Elements -->
+  <div class="floating-icons-container">
+    <img src="assets/orb.png" class="float-icon float-1" alt="3D Orb">
+    <img src="assets/chip.png" class="float-icon float-2" alt="3D Microchip">
+    <img src="assets/shield.png" class="float-icon float-3" alt="3D Shield">
+    <img src="assets/robot.png" class="float-icon float-4" alt="3D Robot Head">
+    <img src="assets/brain.png" class="float-icon float-5" alt="3D AI Brain">
+  </div>
+
+  <!-- Floating AI Chatbot Button (Bottom Left) -->
+  <button class="chatbot-btn hover-target" id="chatbotToggleBtn" aria-label="Ouvrir l'assistant IA">
+    🤖
+  </button>
+
+  <!-- AI Chatbot Interface -->
+  <div class="chatbot-container" id="chatbotContainer">
+    <div class="chatbot-header">
+      <div class="chatbot-title"><span></span> Agent IA Neural</div>
+      <button class="chatbot-close hover-target" id="chatbotCloseBtn">✕</button>
+    </div>
+    
+    <div class="chatbot-messages" id="chatbotMessages">
+      <div class="chat-message bot">
+        Bonjour ! Je suis l'Agent IA de l'agence. Posez-moi une question ou choisissez une option ci-dessous.
+      </div>
+    </div>
+    
+    <!-- Quick Questions -->
+    <div class="chatbot-options" id="chatbotOptions">
+      <button class="hover-target quick-question" data-question="Quels sont vos tarifs ?">💸 Quels sont vos tarifs ?</button>
+      <button class="hover-target quick-question" data-question="Comment fonctionne l'Automation WhatsApp ?">📱 Automation WhatsApp ?</button>
+    </div>
+
+    <!-- User Input Field -->
+    <div class="chatbot-input-area">
+      <input type="text" id="chatInput" class="hover-target" placeholder="Posez votre question...">
+      <button id="chatSendBtn" class="hover-target">Envoyer</button>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="logo">Neural.AI</div>
+    <nav>
+      <ul>
+        <li><a href="#services" class="hover-target">Catalogue</a></li>
+        <li><a href="#infrastructure" class="hover-target">Déploiement</a></li>
+        <li><a href="#pricing" class="hover-target">Packs</a></li>
+        <li><a href="#contact" class="hover-target">Contact</a></li>
+        <li><a href="order.html" class="hover-target" style="color: var(--neon-blue);">Commander</a></li>
+        <li>
+          <button class="theme-toggle hover-target" id="themeBtn">Mode Clair</button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container reveal">
+      <h1>Automatisation IA Haut de Gamme</h1>
+      <p>Des agents IA et des workflows intelligents qui transforment votre entreprise en une machine autonome et performante.</p>
+      <button class="btn hover-target contact-btn">Démarrer la Transformation</button>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="container reveal search-section">
+      <div class="search-container">
+        <input type="text" id="searchInput" class="search-bar hover-target" placeholder="Rechercher une solution (ex: Telegram, Landing)...">
+      </div>
+    </section>
+
+    <!-- Services Grid Section -->
+    <section class="container" id="services">
+      <div class="reveal">
+        <h2 class="section-title">Catalogue des Solutions IA</h2>
+      </div>
+      <div class="services-grid" id="servicesGrid">
+        <article class="card reveal service-card" data-name="Bot Telegram Intelligent" data-desc="Support client 24/7, qualification de leads.">
+          <h3>Bot Telegram Intelligent</h3>
+          <div class="price">300 €<span> ≈ 46 500 DA</span></div>
+          <p>Support client 24/7, qualification de leads, envoi de fichiers/médias automatisé et gestion de communauté.</p>
+          <a href="order.html?service=Bot Telegram" class="btn hover-target">Déployer →</a>
+        </article>
+        
+        <article class="card reveal service-card" data-name="Automation WhatsApp" data-desc="Interaction directe sur WhatsApp Business.">
+          <h3>Automation WhatsApp</h3>
+          <div class="price">450 €<span> ≈ 69 750 DA</span></div>
+          <p>Interaction directe sur WhatsApp Business : gestion de catalogue, relances automatisées et réponses instantanées.</p>
+          <a href="order.html?service=Automation WhatsApp" class="btn hover-target">Déployer →</a>
+        </article>
+        
+        <article class="card reveal service-card" data-name="Agent Email Autonome" data-desc="Triage de boîte mail, analyse de sentiment.">
+          <h3>Agent Email Autonome</h3>
+          <div class="price">250 €<span> ≈ 38 750 DA</span></div>
+          <p>Triage de boîte mail, analyse de sentiment, génération automatique de réponses (factures, rendez-vous, support N1).</p>
+          <a href="order.html?service=Agent Email" class="btn hover-target">Déployer →</a>
+        </article>
+        
+        <article class="card reveal service-card" data-name="Chatbot pour Site Web" data-desc="Widget IA conversationnel connecté.">
+          <h3>Chatbot pour Site Web</h3>
+          <div class="price">350 €<span> ≈ 54 250 DA</span></div>
+          <p>Widget IA conversationnel connecté à une base de connaissances pour guider et capturer les informations des visiteurs.</p>
+          <a href="order.html?service=Chatbot" class="btn hover-target">Déployer →</a>
+        </article>
+        
+        <article class="card reveal service-card" data-name="Création de Landing Page" data-desc="Conception et développement optimisée.">
+          <h3>Création de Landing Page</h3>
+          <div class="price">250 €<span> ≈ 38 750 DA</span></div>
+          <p>Conception et développement d'une page de capture ou de vente optimisée pour la conversion, UI/UX moderne et responsive.</p>
+          <a href="order.html?service=Landing Page" class="btn hover-target">Déployer →</a>
+        </article>
+        
+        <article class="card reveal service-card" data-name="Assistant Contenu Viral" data-desc="Générateur automatique de scripts.">
+          <h3>Assistant Contenu Viral</h3>
+          <div class="price">300 €<span> ≈ 46 500 DA</span></div>
+          <p>Générateur automatique de scripts (TikTok, Reels), briefs de contenu, posts LinkedIn/Instagram basés sur les tendances IA.</p>
+          <a href="order.html?service=Contenu Viral" class="btn hover-target">Déployer →</a>
+        </article>
+        
+        <article class="card reveal service-card" data-name="Création de Site Web" data-desc="Conception et développement de site web complet.">
+          <h3>Création de Site Web</h3>
+          <div class="price">280 €<span> ≈ 43 400 DA</span></div>
+          <p>Conception et développement d'un site web complet, vitrine ou e-commerce, optimisé SEO avec un design premium sur mesure.</p>
+          <a href="order.html?service=Site Web" class="btn hover-target">Déployer →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Animated Robot Section (CSS Only) -->
+    <section class="container reveal">
+      <div class="robot-container">
+        <div class="robot">
+          <div class="robot-head hover-target">
+            <div class="robot-eye left"></div>
+            <div class="robot-eye right"></div>
+          </div>
+          <div class="robot-body">
+            <div class="robot-arm left"></div>
+            <div class="robot-arm right"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infrastructure Options Section -->
+    <section class="pricing-section container reveal" id="infrastructure">
+      <h2 class="section-title text-blue">Options de Déploiement</h2>
+      <div class="services-grid infrastructure-grid">
+        <article class="card reveal">
+          <h3>Déploiement Cloud (Hostinger)</h3>
+          <div class="price big-price">2.99 € - 9.99 €<span> / mois</span></div>
+          <p style="margin-top: 15px;">Configuration et mise en ligne complète sur l'hébergeur Hostinger pour une disponibilité à 99.9%.</p>
+          <div style="margin-top: 15px; padding: 10px; border-radius: 10px; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--neon-purple);">
+            <p class="disclaimer" style="margin-top: 0; color: var(--text-main); font-weight: 600;">Paiement direct chez Hostinger</p>
+            <p class="disclaimer" style="margin-top: 5px;">Le coût de l'abonnement du serveur est à la charge du client selon la puissance choisie.</p>
+          </div>
+        </article>
+        
+        <article class="card reveal">
+          <h3>Déploiement Local</h3>
+          <div class="price big-price" style="color: #00ff00;">0 €<span> (Gratuit)</span></div>
+          <p style="margin-top: 15px;">Installation sécurisée directement sur votre propre infrastructure ou machine locale via Docker.</p>
+          <div style="margin-top: 15px; padding: 10px; border-radius: 10px; background: rgba(0, 243, 255, 0.1); border: 1px solid var(--neon-blue);">
+            <p class="disclaimer" style="margin-top: 0; color: var(--neon-blue); font-weight: bold; font-size: 14px;">Hébergement 100% GRATUIT !</p>
+            <p class="disclaimer" style="margin-top: 5px;">Aucun abonnement cloud ni frais de serveur à payer par la suite.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Ready-Made Packs Section -->
+    <section class="pricing-section container reveal" id="pricing">
+      <h2 class="section-title">Formules Clés en Main</h2>
+      <p class="section-subtitle">Packs recommandés pour une intégration complète et immédiate.</p>
+      
+      <div class="services-grid">
+        <article class="card reveal card-purple">
+          <h3 class="text-purple">Pack Visibilité & Trafic</h3>
+          <div class="price">750 €<span> ≈ 116 250 DA</span></div>
+          <p class="pack-inclus">Inclus :</p>
+          <ul class="pack-list">
+            <li>Landing Page</li>
+            <li>Assistant Contenu Viral</li>
+            <li>Bot Telegram</li>
+          </ul>
+          <a href="order.html?service=Service Personnalisé" class="btn purple hover-target" style="text-decoration:none;">Sélectionner →</a>
+        </article>
+        
+        <article class="card reveal card-purple-glow">
+          <h3 class="text-purple">Pack Omnicanal Entreprise</h3>
+          <div class="price">1 300 €<span> ≈ 201 500 DA</span></div>
+          <p class="pack-inclus">Inclus :</p>
+          <ul class="pack-list">
+            <li>Landing Page</li>
+            <li>WhatsApp Business</li>
+            <li>Agent Email</li>
+            <li>Assistant Contenu</li>
+          </ul>
+          <a href="order.html?service=Service Personnalisé" class="btn purple hover-target" style="text-decoration:none;">Sélectionner →</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact Section -->
+  <section class="container reveal" id="contact" style="margin-top: 80px;">
+    <h2 class="section-title">Contactez-Nous</h2>
+    <p class="section-subtitle">Prêt à automatiser votre business ? Contactez-nous par le canal de votre choix.</p>
+    <div class="services-grid" style="grid-template-columns: repeat(3, 1fr);">
+      
+      <a href="mailto:benaissa.rania145@gmail.com" class="card reveal" style="text-decoration: none; text-align: center; align-items: center;">
+        <span style="font-size: 2.5rem; margin-bottom: 15px;">📧</span>
+        <h3>Email</h3>
+        <p style="color: var(--neon-blue); font-weight: 600; font-size: 14px;">benaissa.rania145@gmail.com</p>
+      </a>
+
+      <a href="https://wa.me/213657542565" target="_blank" class="card reveal" style="text-decoration: none; text-align: center; align-items: center;">
+        <span style="font-size: 2.5rem; margin-bottom: 15px;">💬</span>
+        <h3>WhatsApp</h3>
+        <p style="color: var(--neon-blue); font-weight: 600; font-size: 14px;">+213 657 542 565</p>
+      </a>
+
+      <a href="order.html" class="card reveal" style="text-decoration: none; text-align: center; align-items: center;">
+        <span style="font-size: 2.5rem; margin-bottom: 15px;">🚀</span>
+        <h3>Passer Commande</h3>
+        <p style="color: var(--neon-purple); font-weight: 600; font-size: 14px;">Formulaire en ligne</p>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container" style="display: flex; flex-direction: column; align-items: center; gap: 10px;">
+      <p>&copy; 2026 AI Agency — Propulsé par l'Intelligence Artificielle</p>
+      <p style="font-size: 12px; color: var(--text-muted);">
+        📧 benaissa.rania145@gmail.com &nbsp;|&nbsp; 📱 +213 657 542 565
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/script.js"></script>
+</body>
+</html>
